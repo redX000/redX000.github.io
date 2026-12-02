@@ -10,7 +10,7 @@
     --red-glow: rgba(255, 0, 34, 0.5);
     --red-border: rgba(255, 0, 34, 0.2);
     --white: #e8e8e8;
-    --muted: #666;
+    --muted: #9a9a9a;   /* was #666 (~3.5:1 on --bg, below WCAG AA 4.5:1); now ~7:1 */
     --light-muted: #999;
     --card-bg: rgba(12, 12, 12, 0.9);
     --card-bg2: rgba(8, 8, 8, 0.95);
@@ -34,7 +34,7 @@ body {
 /* =====================
    BACKGROUND EFFECTS
 ===================== */
-#matrix-canvas {
+#matrix-canvas, #particle-canvas {   /* 2026-12: canvas was renamed in V3 but its CSS was not */
     position: fixed;
     inset: 0;
     z-index: 0;
@@ -69,7 +69,10 @@ body {
     z-index: 1;
 }
 
-body > *:not(#matrix-canvas):not(.vignette):not(.scanline):not(.grid-overlay) {
+/* Fix 2026-12: the previous selector `body > *:not(#matrix-canvas)...` out-ranked the `position: fixed` rules of the
+   particle canvas, background image, intro, modal and navbar, pushing them into the page flow (blank first screen,
+   non-sticky navigation). Only the flow content is lifted above the decorative layers now. */
+header.hero, main, footer {
     position: relative;
     z-index: 2;
 }
@@ -844,7 +847,7 @@ section > h2::after {
 
 .lang-card:hover { border-color: var(--red-border); transform: translateY(-3px); }
 .lang-flag { font-size: 2.5rem; }
-.lang-card h4 { margin: 0.5rem 0; font-size: 0.9rem; letter-spacing: 2px; }
+.lang-card h4, .lang-card h3 { margin: 0.5rem 0; font-size: 0.9rem; letter-spacing: 2px; }
 
 .lang-bar {
     width: 100%; height: 3px;
@@ -882,7 +885,7 @@ section > h2::after {
 
 .contact-card:hover { border-color: var(--red); transform: translateY(-5px); box-shadow: 0 10px 40px var(--red-dim); }
 .contact-card i { font-size: 2rem; color: var(--red); margin-bottom: 1rem; display: block; }
-.contact-card h4 { font-size: 0.7rem; letter-spacing: 3px; color: var(--muted); margin-bottom: 0.8rem; }
+.contact-card h4, .contact-card h3 { font-size: 0.7rem; letter-spacing: 3px; color: var(--muted); margin-bottom: 0.8rem; }
 .contact-card a { color: var(--white); text-decoration: none; font-size: 0.85rem; transition: color 0.3s; }
 .contact-card a:hover { color: var(--red); }
 
@@ -951,8 +954,9 @@ footer p { color: var(--muted); font-size: 0.75rem; letter-spacing: 1px; }
 /* =====================
    ANIMATIONS
 ===================== */
-.animate { opacity: 0; transform: translateY(25px); transition: opacity 0.7s ease, transform 0.7s ease; }
-.animate.visible { opacity: 1; transform: translateY(0); }
+/* Reveal-on-scroll only when JavaScript runs (content stays visible without JS) */
+.js .animate { opacity: 0; transform: translateY(25px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.js .animate.visible { opacity: 1; transform: translateY(0); }
 
 /* =====================
    RESPONSIVE
@@ -1680,3 +1684,38 @@ footer p { color: var(--muted); font-size: 0.75rem; letter-spacing: 1px; }
         background: var(--bg2);
     }
 }
+
+
+/* =====================
+   ACCESSIBILITY ADDITIONS (2026-12)
+===================== */
+.skip-link {
+    position: absolute; left: 1rem; top: -60px; z-index: 20000;
+    background: var(--red); color: #000; padding: 0.6rem 1rem; font-weight: 700; text-decoration: none;
+}
+.skip-link:focus { top: 1rem; }
+.visually-hidden {
+    position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+a:focus-visible, button:focus-visible, [role="button"]:focus-visible {
+    outline: 2px solid var(--red-bright); outline-offset: 3px;
+}
+.mod-head, .intel-head { cursor: pointer; }
+span.btn-small[aria-disabled="true"] { opacity: 0.7; cursor: default; }
+span.btn-small[aria-disabled="true"]:hover { background: transparent; color: inherit; border-color: inherit; }
+.section-note strong { color: var(--white); }
+.hero-title { max-width: 72ch; }
+.stat-label { max-width: 22ch; display: inline-block; }
+.hero-stats { align-items: flex-start; }
+.hero-stats .stat { justify-content: flex-start; }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+                             transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    .js .animate { opacity: 1; transform: none; }
+    #particle-canvas, .scanline { display: none; }
+}
+/* Mobile overflow fix (2026-12): long terminal lines forced the profile grid wider than small screens */
+.profile-grid > * { min-width: 0; }
+.terminal-body { white-space: pre-wrap; overflow-wrap: anywhere; }

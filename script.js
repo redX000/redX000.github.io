@@ -1,9 +1,11 @@
 /* =====================
    PARTICLE BACKGROUND (v1 style)
 ===================== */
+const REDUCED_MOTION = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 (function initParticles() {
     const canvas = document.getElementById('particle-canvas');
-    if (!canvas) return;
+    if (!canvas || REDUCED_MOTION) return;
     const ctx = canvas.getContext('2d');
     let particles = [];
     const COUNT = 70;
@@ -91,13 +93,7 @@
 /* =====================
    PAGE LOAD
 ===================== */
-document.body.style.opacity = "0";
-window.addEventListener("load", () => {
-    setTimeout(() => {
-        document.body.style.transition = "opacity 0.5s ease";
-        document.body.style.opacity = "1";
-    }, 500);
-});
+/* (2026-12) The page is no longer hidden until the load event: content is visible immediately. */
 
 /* =====================
    NAVBAR
@@ -115,15 +111,19 @@ const navMenu = document.querySelector('.nav-menu');
 
 if (navToggle) {
     navToggle.addEventListener('click', () => {
-        navMenu.classList.toggle('active');
+        const open = navMenu.classList.toggle('active');
         const icon = navToggle.querySelector('i');
-        icon.classList.toggle('fa-bars');
-        icon.classList.toggle('fa-times');
+        icon.classList.toggle('fa-bars', !open);
+        icon.classList.toggle('fa-times', open);
+        navToggle.setAttribute('aria-expanded', String(open));
+        navToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
     });
     document.querySelectorAll('.nav-menu a').forEach(link => {
         link.addEventListener('click', () => {
             navMenu.classList.remove('active');
             navToggle.querySelector('i').classList.replace('fa-times', 'fa-bars');
+            navToggle.setAttribute('aria-expanded', 'false');
+            navToggle.setAttribute('aria-label', 'Open navigation menu');
         });
     });
 }
@@ -145,15 +145,12 @@ document.querySelectorAll(".animate").forEach(el => observer.observe(el));
     if (!el) return;
 
     const strings = [
-        'nmap -sC -sV -O target.htb',
-        'Threat Intelligence & Counter-Terrorism',
-        'sqlmap -u "http://target/id=1" --dbs',
-        'Cybercrime Investigation & Digital Forensics',
-        'Building Custom Offensive Security Tools',
-        'hashcat -m 0 -a 0 hashes.txt rockyou.txt',
-        'Red Team Engagement & Adversary Simulation',
-        'python3 exploit.py --target 10.10.10.x',
-        'OSINT • HUMINT • SIGINT Analysis'
+        'Security operations · SIEM · log analysis',
+        'Cybercrime investigation & digital forensics',
+        'Threat intelligence · MITRE ATT&CK',
+        'python3 -m vulnscan http://127.0.0.1:8080 --headers   # own lab only',
+        'OSINT · threat-actor profiling · reporting',
+        'Graduating 2027 — open to graduate roles'
     ];
 
     let idx = 0, charIdx = 0, deleting = false;
@@ -172,14 +169,15 @@ document.querySelectorAll(".animate").forEach(el => observer.observe(el));
             setTimeout(type, 20);
         }
     }
-    setTimeout(type, 5500); // delay until after intro
+    if (REDUCED_MOTION) { el.textContent = strings[0]; return; }
+    setTimeout(type, 800);
 })();
 
 /* =====================
    COUNTER ANIMATION
 ===================== */
 (function initCounters() {
-    const counters = document.querySelectorAll('.stat-num');
+    const counters = document.querySelectorAll('.stat-num[data-count]');
     const obs = new IntersectionObserver(entries => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
@@ -339,3 +337,19 @@ window.addEventListener('scroll', () => {
 console.log('%c[REDX] COUNTER-THREAT OPERATIONS', 'color:#ff0022;font-size:20px;font-weight:bold;');
 console.log('%c⚠ UNAUTHORIZED ACCESS WILL BE LOGGED AND TRACED', 'color:#ff0022;font-size:12px;');
 console.log('%cOperator: Yassine Lasraoui | github.com/redX000', 'color:#666;font-size:11px;');
+
+
+/* =====================
+   KEYBOARD ACCESS FOR EXPANDABLE CARDS (2026-12)
+===================== */
+document.querySelectorAll('.mod-head, .intel-head').forEach(head => {
+    const card = head.parentElement;
+    head.setAttribute('role', 'button');
+    head.setAttribute('tabindex', '0');
+    head.setAttribute('aria-expanded', String(card.classList.contains('open')));
+    head.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); head.click(); }
+    });
+    new MutationObserver(() => head.setAttribute('aria-expanded', String(card.classList.contains('open'))))
+        .observe(card, { attributes: true, attributeFilter: ['class'] });
+});

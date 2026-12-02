@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yassine Lasraoui — Portfolio</title>
+    <title>Yassine Lasraoui — Cybersecurity Student Portfolio</title>
 
-    <meta name="description" content="Yassine Lasraoui is a Red Team Operator specialising in penetration testing, cybercrime investigation, counter-terrorism intelligence, and digital forensics.">
-    <meta name="keywords" content="Yassine Lasraoui, Lasraoui Yassine, red team, cybersecurity, ethical hacking, penetration testing, cybercrime, counter-terrorism, threat intelligence, OSINT">
+    <meta name="description" content="Yassine Lasraoui — final-year BSc (Hons) Cybersecurity student at Solent University (graduating 2027), focused on security analysis, cybercrime investigation and threat intelligence.">
+    <meta name="keywords" content="Yassine Lasraoui, cybersecurity student, security analyst, cybercrime investigation, threat intelligence, digital forensics, SOC, Solent University">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Yassine Lasraoui">
+    <meta name="theme-color" content="#050505">
 
-    <meta property="og:title" content="Yassine Lasraoui — Portfolio">
-    <meta property="og:description" content="Explore the portfolio of Yassine Lasraoui, a Red Team Operator focused on penetration testing, cybercrime analysis, counter-terrorism intelligence, and digital forensics.">
+    <meta property="og:title" content="Yassine Lasraoui — Cybersecurity Student Portfolio">
+    <meta property="og:description" content="Final-year BSc (Hons) Cybersecurity student at Solent University (graduating 2027): security analysis, cybercrime investigation and threat intelligence, with independent open-source security tools.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://redx000.github.io">
     <meta property="og:image" content="https://redx000.github.io/assets/img/profile.jpg">
@@ -23,8 +24,8 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Yassine Lasraoui",
-        "alternateName": "Lasraoui Yassine",
-        "jobTitle": "Red Team Operator",
+        "jobTitle": "Cybersecurity student (BSc Hons, final year)",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "Solent University" },
         "url": "https://redx000.github.io",
         "sameAs": [
             "https://github.com/redX000",
@@ -33,6 +34,7 @@
         "image": "https://redx000.github.io/assets/img/profile.jpg"
     }
     </script>
+    <script>document.documentElement.classList.add('js');</script>
 
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔴%3C/text%3E%3C/svg%3E">
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -41,63 +43,45 @@
 </head>
 <body>
 
-<!-- ========== CINEMATIC INTRO ========== -->
-<div id="cinematic-intro">
-    <div class="intro-bg"></div>
-    <div class="intro-glitch-lines"></div>
-    <div class="intro-fingerprint">
-        <img src="assets/img/fingerprint.jpg" alt="">
-        <div class="scan-line-anim"></div>
-    </div>
-    <div class="intro-content">
-        <div class="intro-scan-text">SCANNING BIOMETRICS...</div>
-        <div class="intro-logo">
-            <span class="intro-bracket">[</span>RED<span class="intro-accent">X</span><span class="intro-bracket">]</span>
-        </div>
-        <div class="intro-tagline">COUNTER-THREAT OPERATIONS</div>
-        <div class="intro-bar"><div class="intro-bar-fill"></div></div>
-        <div class="intro-status">IDENTITY VERIFIED — ACCESS GRANTED</div>
-    </div>
-</div>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<!-- ========== BACKGROUND EFFECTS ========== -->
-<div class="hero-bg-image"></div>
-<canvas id="particle-canvas"></canvas>
-<div class="scanline"></div>
+<!-- ========== BACKGROUND EFFECTS (decorative) ========== -->
+<div class="hero-bg-image" aria-hidden="true"></div>
+<canvas id="particle-canvas" aria-hidden="true"></canvas>
+<div class="scanline" aria-hidden="true"></div>
 
 <!-- ========== ABOUT ME MODAL ========== -->
 <div id="about-modal" class="modal-overlay" aria-hidden="true">
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="about-modal-title" aria-describedby="about-modal-desc">
-        <button class="modal-close" id="modal-close" aria-label="Close biography dialog"><i class="fas fa-times"></i></button>
+        <button class="modal-close" id="modal-close" aria-label="Close biography dialog"><i class="fas fa-times" aria-hidden="true"></i></button>
         <div class="modal-photo">
-            <img src="assets/img/profile.jpg" alt="Yassine Lasraoui"
-                 onerror="this.style.display='none';this.parentElement.querySelector('.photo-placeholder').style.display='flex'">
+            <img src="assets/img/profile.jpg" alt="Photo of Yassine Lasraoui" width="320" height="320">
         </div>
         <div class="modal-content">
             <div class="modal-bio">
                 <h2 id="about-modal-title">Yassine Lasraoui</h2>
-                <div class="modal-role">RED TEAM OPERATOR <span class="accent">//</span> COUNTER-THREAT SPECIALIST</div>
+                <div class="modal-role">CYBERSECURITY STUDENT <span class="accent">//</span> ASPIRING SECURITY ANALYST</div>
                 <div class="modal-divider"></div>
                 <div class="modal-desc-wrap" id="about-modal-desc">
                     <p class="modal-desc">
-                        Cybersecurity student at Solent University in Southampton with a strong passion for cybercrime investigation, counter-terrorism, and intelligence analysis. Driven by a long-standing interest in detective work, I am focused on developing the technical, analytical, and investigative skills needed to identify threats, uncover digital evidence, and support security operations.
+                        Final-year BSc (Hons) Cybersecurity student at Solent University in Southampton (graduating 2027), with a strong interest in cybercrime investigation, intelligence analysis and counter-terrorism. Driven by a long-standing interest in investigative work, I am developing the technical, analytical and investigative skills needed to identify threats, handle digital evidence and support security operations.
                     </p>
                     <p class="modal-desc">
-                        Alongside my studies, I maintain an active lifestyle through parkour and mixed martial arts, which strengthen my discipline, resilience, and problem-solving mindset. I am motivated to pursue a career where I can contribute to protecting organisations and society from evolving cyber threats through investigation, analysis, and proactive defense.
+                        Alongside my studies, I keep an active lifestyle through parkour and mixed martial arts, which build discipline, resilience and a problem-solving mindset. I want to work where I can help protect organisations and the public from evolving cyber threats through investigation, analysis and proactive defence.
                     </p>
                 </div>
                 <div class="modal-tags">
+                    <span>Security Operations</span>
                     <span>Cybercrime Investigation</span>
-                    <span>Counter-Terrorism</span>
-                    <span>Intelligence Analysis</span>
+                    <span>Threat Intelligence</span>
                     <span>Digital Forensics</span>
                     <span>OSINT</span>
-                    <span>Penetration Testing</span>
+                    <span>Security Testing (authorised labs)</span>
                 </div>
                 <div class="modal-links">
-                    <a href="https://www.linkedin.com/in/yassine-lasraoui-158473299" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/redX000" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="mailto:yassineax10@gmail.com"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/yassine-lasraoui-158473299" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="https://github.com/redX000" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)"><i class="fab fa-github" aria-hidden="true"></i></a>
+                    <a href="mailto:yassineax10@gmail.com" aria-label="Email Yassine"><i class="fas fa-envelope" aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
@@ -105,324 +89,315 @@
 </div>
 
 <!-- ========== NAVIGATION ========== -->
-<nav id="navbar">
+<nav id="navbar" aria-label="Main">
     <div class="nav-container">
-        <a href="#" class="nav-logo">
-            <span class="logo-bracket">[</span>RED<span class="accent">X</span><span class="logo-bracket">]</span><span class="nav-cursor">_</span>
+        <a href="#top" class="nav-logo" aria-label="REDX — back to top">
+            <span class="logo-bracket">[</span>RED<span class="accent">X</span><span class="logo-bracket">]</span><span class="nav-cursor" aria-hidden="true">_</span>
         </a>
-        <ul class="nav-menu">
-            <li><a href="#profile"><i class="fas fa-crosshairs"></i> PROFILE</a></li>
-            <li><a href="#arsenal"><i class="fas fa-shield-halved"></i> ARSENAL</a></li>
-            <li><a href="#projects"><i class="fas fa-terminal"></i> TOOLS</a></li>
-            <li><a href="#training"><i class="fas fa-skull-crossbones"></i> TRAINING</a></li>
-            <li><a href="#intel"><i class="fas fa-file-shield"></i> INTEL</a></li>
-            <li><a href="#comms"><i class="fas fa-satellite-dish"></i> COMMS</a></li>
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="#about"><i class="fas fa-user" aria-hidden="true"></i> ABOUT</a></li>
+            <li><a href="#skills"><i class="fas fa-layer-group" aria-hidden="true"></i> SKILLS</a></li>
+            <li><a href="#projects"><i class="fas fa-terminal" aria-hidden="true"></i> PROJECTS</a></li>
+            <li><a href="#education"><i class="fas fa-graduation-cap" aria-hidden="true"></i> EDUCATION</a></li>
+            <li><a href="#academic"><i class="fas fa-file-lines" aria-hidden="true"></i> ACADEMIC WORK</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope" aria-hidden="true"></i> CONTACT</a></li>
         </ul>
-        <button class="nav-toggle" id="nav-toggle"><i class="fas fa-bars"></i></button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-controls="nav-menu" aria-expanded="false"><i class="fas fa-bars" aria-hidden="true"></i></button>
     </div>
 </nav>
 
 <!-- ========== HERO ========== -->
-<header class="hero animate">
+<header class="hero animate" id="top">
     <div class="hero-content">
         <div class="hero-threat-level">
-            <span class="threat-dot"></span> THREAT LEVEL: <span class="accent">MAXIMUM</span>
+            <span class="threat-dot" aria-hidden="true"></span> FINAL-YEAR STUDENT <span class="accent">·</span> GRADUATING 2027
         </div>
         <h1><span class="accent glitch" data-text="YASSINE">YASSINE</span> <span class="surname">LASRAOUI</span></h1>
-        <div class="hero-title">RED TEAM OPERATOR <span class="separator">//</span> COUNTER-THREAT SPECIALIST</div>
+        <p class="hero-title">BSC (HONS) CYBERSECURITY <span class="separator">//</span> SECURITY ANALYSIS · CYBERCRIME INVESTIGATION · THREAT INTELLIGENCE</p>
 
-        <div class="typed-wrap">
-            <span class="prompt">root@redx:~$</span> <span id="typed-text"></span><span class="typed-cursor">█</span>
+        <div class="typed-wrap" aria-hidden="true">
+            <span class="prompt">redx@lab:~$</span> <span id="typed-text"></span><span class="typed-cursor">█</span>
         </div>
 
         <div class="hero-stats">
-            <div class="stat"><span class="stat-num" data-count="9">0</span><span class="stat-label">WEAPONS BUILT</span></div>
-            <div class="stat-divider"></div>
-            <div class="stat"><span class="stat-num" data-count="17">0</span><span class="stat-label">MODULES CLEARED</span></div>
-            <div class="stat-divider"></div>
-            <div class="stat"><span class="stat-num" data-count="4">0</span><span class="stat-label">INTEL REPORTS</span></div>
+            <div class="stat"><span class="stat-num" data-count="6">6</span><span class="stat-label">OPEN-SOURCE SECURITY TOOLS</span></div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat"><span class="stat-num" data-count="9">9</span><span class="stat-label">CISCO CYBEROPS CHECKPOINTS (AVG 90.33%)</span></div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat"><span class="stat-num">Y3</span><span class="stat-label">FINAL YEAR, SOLENT UNIVERSITY</span></div>
         </div>
 
         <div class="hero-actions">
-            <a href="#projects" class="btn primary"><i class="fas fa-skull"></i> VIEW ARSENAL</a>
-            <a href="#intel" class="btn"><i class="fas fa-user-secret"></i> INTEL REPORTS</a>
-            <button class="btn about-trigger" id="about-trigger"><i class="fas fa-id-card"></i> ABOUT ME</button>
+            <a href="#projects" class="btn primary"><i class="fas fa-code" aria-hidden="true"></i> VIEW PROJECTS</a>
+            <a href="#education" class="btn"><i class="fas fa-graduation-cap" aria-hidden="true"></i> EDUCATION &amp; TRAINING</a>
+            <button class="btn about-trigger" id="about-trigger"><i class="fas fa-id-card" aria-hidden="true"></i> ABOUT ME</button>
         </div>
 
         <div class="hero-links">
-            <a href="https://www.linkedin.com/in/yassine-lasraoui-158473299" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/redX000" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-            <a href="mailto:yassineax10@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/yassine-lasraoui-158473299" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+            <a href="https://github.com/redX000" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a href="mailto:yassineax10@gmail.com" aria-label="Email Yassine"><i class="fas fa-envelope" aria-hidden="true"></i></a>
         </div>
     </div>
 </header>
 
-<main>
+<main id="main">
 
-<!-- ========== PROFILE ========== -->
-<section id="profile" class="animate">
-    <h2><i class="fas fa-crosshairs"></i> OPERATOR PROFILE</h2>
+<!-- ========== ABOUT ========== -->
+<section id="about" class="animate">
+    <h2><i class="fas fa-user" aria-hidden="true"></i> ABOUT</h2>
     <div class="profile-grid">
         <div class="profile-text">
             <div class="quote-block">
                 <p>"Security isn't about perfection — it's about staying one step ahead, because every system can be broken given enough time."</p>
             </div>
-            <p>Red team operator and cybersecurity specialist with hands-on experience in penetration testing, cybercrime analysis, counter-terrorism intelligence, and adversarial threat simulation. I build real weapons, break real systems, and then build the defenses to stop them.</p>
-            <p>Focused on the intersection of <strong class="accent">cybercrime investigation</strong> and <strong class="accent">counter-terrorism operations</strong> — understanding how threat actors operate to disrupt, investigate, and neutralize threats before they materialize.</p>
-            <p>Founder of the <strong class="accent">REDX</strong> cybersecurity initiative — building next-generation offensive security solutions.</p>
-            <button class="btn-small about-trigger" id="about-trigger-2"><i class="fas fa-id-card"></i> VIEW FULL DOSSIER</button>
+            <p>Final-year cybersecurity student preparing for graduate <strong class="accent">Security Analyst</strong>, <strong class="accent">cybercrime investigation</strong> and <strong class="accent">threat intelligence</strong> roles. My studies and independent projects cover security operations, log and alert analysis, digital forensics, threat-actor analysis and security testing in authorised lab environments.</p>
+            <p>I learn best by building: I have written six open-source security tools in Python (web-security checks, phishing analysis, packet capture, hash auditing, subdomain discovery and steganography), each documented for authorised and educational use only.</p>
+            <p><strong class="accent">REDX</strong> is the name I use for my independent projects, including a private, in-development website-security toolkit for small businesses.</p>
+            <button class="btn-small about-trigger" id="about-trigger-2"><i class="fas fa-id-card" aria-hidden="true"></i> READ FULL BIO</button>
         </div>
         <div class="profile-right">
             <div class="profile-avatar">
-                <img src="assets/img/hacker-avatar.jpg" alt="REDX">
+                <img src="assets/img/hacker-avatar.jpg" alt="REDX logo artwork" width="400" height="400" loading="lazy">
                 <div class="avatar-overlay">
-                    <span class="avatar-label">REDX-000</span>
+                    <span class="avatar-label">REDX</span>
                 </div>
             </div>
             <div class="profile-terminal">
                 <div class="terminal-header">
-                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    <span class="terminal-title">operator_profile.sh</span>
+                    <span class="dot red" aria-hidden="true"></span><span class="dot yellow" aria-hidden="true"></span><span class="dot green" aria-hidden="true"></span>
+                    <span class="terminal-title">profile.txt</span>
                 </div>
-                <pre class="terminal-body"><span class="t-green">┌──(redx㉿kali)</span>-<span class="t-blue">[~/ops]</span>
-<span class="t-green">└─$</span> cat /etc/redx/operator.conf
+                <pre class="terminal-body"><span class="t-green">redx@lab</span>:<span class="t-blue">~</span>$ cat profile.txt
 
-<span class="t-red">  Name:     Yassine Lasraoui
-  Callsign: REDX-000
-  Role:     Red Team Lead
-  Sector:   Cybercrime / Counter-terrorism
-  Stack:    Python │ Bash │ SQL
-  Focus:    OffSec │ OSINT │ Forensics
-  Status:   ACTIVE 🔴</span>
+<span class="t-red">  Name:      Yassine Lasraoui
+  Status:    BSc (Hons) Cybersecurity, final year
+  Graduates: 2027 — Solent University, Southampton
+  Seeking:   Graduate Security Analyst / SOC,
+             cybercrime investigation, threat intel
+  Stack:     Python │ Bash │ SQL │ Linux │ Git
+  Interests: OSINT │ Forensics │ Threat analysis</span>
 </pre>
             </div>
         </div>
     </div>
 </section>
 
-<!-- ========== ARSENAL ========== -->
-<section id="arsenal" class="animate">
-    <h2><i class="fas fa-shield-halved"></i> TACTICAL ARSENAL</h2>
+<!-- ========== SKILLS ========== -->
+<section id="skills" class="animate">
+    <h2><i class="fas fa-layer-group" aria-hidden="true"></i> TECHNICAL COMPETENCIES</h2>
+    <p class="section-note"><i class="fas fa-circle-info" aria-hidden="true"></i> Developed through university coursework, Cisco Networking Academy training and independent lab projects.</p>
     <div class="arsenal-grid">
         <div class="arsenal-card">
-            <div class="arsenal-icon"><i class="fas fa-crosshairs"></i></div>
-            <h3>OFFENSIVE OPS</h3>
-            <ul><li>Penetration Testing</li><li>Web Application Exploitation</li><li>Network Attack & Lateral Movement</li><li>Social Engineering & Phishing</li><li>Payload Development</li><li>Red Team Engagement</li></ul>
+            <div class="arsenal-icon"><i class="fas fa-desktop" aria-hidden="true"></i></div>
+            <h3>SECURITY OPERATIONS</h3>
+            <ul><li>SIEM and log analysis</li><li>Alert triage and incident response fundamentals</li><li>Network traffic and packet analysis</li><li>MITRE ATT&amp;CK mapping</li><li>Vulnerability assessment</li><li>Risk assessment</li></ul>
         </div>
         <div class="arsenal-card">
-            <div class="arsenal-icon"><i class="fas fa-magnifying-glass"></i></div>
-            <h3>INTELLIGENCE</h3>
-            <ul><li>OSINT & Digital Reconnaissance</li><li>Threat Actor Profiling</li><li>Dark Web Monitoring</li><li>MITRE ATT&CK Framework</li><li>Cybercrime Investigation</li><li>Counter-Terrorism Analysis</li></ul>
+            <div class="arsenal-icon"><i class="fas fa-magnifying-glass" aria-hidden="true"></i></div>
+            <h3>INVESTIGATION &amp; INTELLIGENCE</h3>
+            <ul><li>OSINT and digital reconnaissance</li><li>Threat-actor profiling</li><li>Cybercrime investigation</li><li>Digital forensics and evidence handling</li><li>Phishing and email analysis</li><li>Intelligence reporting</li></ul>
         </div>
         <div class="arsenal-card">
-            <div class="arsenal-icon"><i class="fas fa-fingerprint"></i></div>
-            <h3>FORENSICS & DEFENSE</h3>
-            <ul><li>Digital Forensics & Evidence</li><li>Incident Response</li><li>Malware Analysis</li><li>Log Analysis & SIEM</li><li>Vulnerability Assessment</li><li>Security Architecture</li></ul>
+            <div class="arsenal-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+            <h3>SECURITY TESTING (AUTHORISED LABS)</h3>
+            <ul><li>Penetration testing methodology</li><li>Web application security testing</li><li>Network security assessment</li><li>Password and hash auditing</li><li>Secure network design</li><li>Professional reporting</li></ul>
         </div>
         <div class="arsenal-card">
-            <div class="arsenal-icon"><i class="fas fa-code"></i></div>
+            <div class="arsenal-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
             <h3>TOOLING</h3>
-            <ul><li>Python (Primary)</li><li>Bash / Shell Scripting</li><li>SQL & Database Exploitation</li><li>Kali Linux & Custom Distros</li><li>Custom Tool Development</li><li>Automation & CI/CD</li></ul>
+            <ul><li>Python (primary)</li><li>Bash / shell scripting</li><li>SQL and databases</li><li>Kali Linux and virtual labs</li><li>Security tool development</li><li>Git and automation</li></ul>
         </div>
     </div>
 </section>
 
 <!-- ========== PROJECTS ========== -->
 <section id="projects" class="animate">
-    <h2><i class="fas fa-terminal"></i> WEAPONS LAB</h2>
-    <p class="section-note"><i class="fas fa-radiation"></i> Custom-built offensive & defensive tools — open source. Click to deploy.</p>
+    <h2><i class="fas fa-terminal" aria-hidden="true"></i> INDEPENDENT SECURITY PROJECTS</h2>
+    <p class="section-note"><i class="fas fa-scale-balanced" aria-hidden="true"></i> <strong>Responsible use:</strong> these tools are learning projects for authorised testing, education and defensive research only. Use them only on systems you own or have explicit written permission to test. Unauthorised access is illegal (in the UK, under the Computer Misuse Act 1990).</p>
 
     <div class="projects-grid">
-        <div class="project-card" data-severity="critical">
-            <div class="severity-badge critical">FLAGSHIP</div>
-            <div class="project-icon">🧰</div>
-            <h3>redx Toolkit</h3>
-            <p>Unified Flask web console that bundles eight offensive &amp; defensive tools behind one dark-ops UI — port &amp; subdomain recon, web-vuln scanning, live packet capture, phishing analysis, hash cracking, LSB steganography, and media metadata extraction. Fully modular: a new weapon is one Python module plus a template.</p>
-            <div class="project-tags"><span>Flask</span><span>Recon</span><span>Toolkit</span><span>Web UI</span></div>
-            <a href="https://github.com/redX000/redx" target="_blank" class="btn-small"><i class="fab fa-github"></i> DEPLOY</a>
-        </div>
-        <div class="project-card" data-severity="critical">
-            <div class="severity-badge critical">CRITICAL</div>
-            <div class="project-icon">🕷️</div>
+        <div class="project-card">
+            <div class="severity-badge high">WEB SECURITY</div>
+            <div class="project-icon" aria-hidden="true">🕷️</div>
             <h3>VulnScan</h3>
-            <p>Web vulnerability scanner. XSS, SQL Injection, LFI, security headers, SSL misconfigurations. Auto form crawling, zero dependencies.</p>
-            <div class="project-tags"><span>XSS</span><span>SQLi</span><span>LFI</span><span>Headers</span></div>
-            <a href="https://github.com/redX000/VulnScan" target="_blank" class="btn-small"><i class="fab fa-github"></i> DEPLOY</a>
+            <p>Web security checker for authorised targets: security headers, TLS configuration, and basic XSS, SQL-injection and file-inclusion checks with form discovery. Pure Python standard library; JSON output.</p>
+            <div class="project-tags"><span>Python</span><span>OWASP</span><span>Headers</span><span>TLS</span></div>
+            <a href="https://github.com/redX000/VulnScan" target="_blank" rel="noopener noreferrer" class="btn-small"><i class="fab fa-github" aria-hidden="true"></i> VIEW CODE<span class="visually-hidden"> for VulnScan (opens in a new tab)</span></a>
         </div>
-        <div class="project-card" data-severity="high">
-            <div class="severity-badge high">HIGH</div>
-            <div class="project-icon">🎣</div>
+        <div class="project-card">
+            <div class="severity-badge high">THREAT ANALYSIS</div>
+            <div class="project-icon" aria-hidden="true">🎣</div>
             <h3>RedPhish</h3>
-            <p>Advanced phishing URL & email analyzer. Homoglyphs, brand impersonation, entropy scoring, SPF/DKIM/DMARC validation.</p>
+            <p>Phishing URL and email analyser: homoglyph and brand-impersonation checks, entropy scoring and SPF/DKIM/DMARC validation, to support triage of suspicious messages.</p>
             <div class="project-tags"><span>Phishing</span><span>Email</span><span>DMARC</span></div>
-            <a href="https://github.com/redX000/RedPhish" target="_blank" class="btn-small"><i class="fab fa-github"></i> DEPLOY</a>
+            <a href="https://github.com/redX000/RedPhish" target="_blank" rel="noopener noreferrer" class="btn-small"><i class="fab fa-github" aria-hidden="true"></i> VIEW CODE<span class="visually-hidden"> for RedPhish (opens in a new tab)</span></a>
         </div>
-        <div class="project-card" data-severity="high">
-            <div class="severity-badge high">HIGH</div>
-            <div class="project-icon">🐙</div>
-            <h3>HashKraken</h3>
-            <p>Multi-algorithm hash cracker. MD5, SHA-1/256/512, NTLM. Dictionary + brute force with mutation rules engine.</p>
-            <div class="project-tags"><span>Cracking</span><span>MD5</span><span>NTLM</span></div>
-            <a href="https://github.com/redX000/HashKraken" target="_blank" class="btn-small"><i class="fab fa-github"></i> DEPLOY</a>
-        </div>
-        <div class="project-card" data-severity="medium">
-            <div class="severity-badge medium">MEDIUM</div>
-            <div class="project-icon">🔍</div>
-            <h3>SubHunter</h3>
-            <p>Async subdomain enumerator. Multi-threaded DNS bruteforce, crt.sh passive recon, CNAME takeover detection.</p>
-            <div class="project-tags"><span>Recon</span><span>DNS</span><span>Bug Bounty</span></div>
-            <a href="https://github.com/redX000/SubHunter" target="_blank" class="btn-small"><i class="fab fa-github"></i> DEPLOY</a>
-        </div>
-        <div class="project-card" data-severity="medium">
-            <div class="severity-badge medium">MEDIUM</div>
-            <div class="project-icon">👻</div>
+        <div class="project-card">
+            <div class="severity-badge medium">NETWORK ANALYSIS</div>
+            <div class="project-icon" aria-hidden="true">👻</div>
             <h3>NetSpectre</h3>
-            <p>Raw socket packet sniffer. Real-time capture, protocol parsing, TCP flag analysis, live color output, JSON export.</p>
-            <div class="project-tags"><span>Packets</span><span>Sockets</span><span>Network</span></div>
-            <a href="https://github.com/redX000/NetSpectre" target="_blank" class="btn-small"><i class="fab fa-github"></i> DEPLOY</a>
+            <p>Packet capture and protocol analyser using raw sockets: real-time parsing, TCP flag analysis and JSON export, for monitoring networks you are authorised to observe.</p>
+            <div class="project-tags"><span>Packets</span><span>Protocols</span><span>Network</span></div>
+            <a href="https://github.com/redX000/NetSpectre" target="_blank" rel="noopener noreferrer" class="btn-small"><i class="fab fa-github" aria-hidden="true"></i> VIEW CODE<span class="visually-hidden"> for NetSpectre (opens in a new tab)</span></a>
         </div>
-        <div class="project-card" data-severity="low">
-            <div class="severity-badge low">STEALTH</div>
-            <div class="project-icon">🔐</div>
+        <div class="project-card">
+            <div class="severity-badge medium">PASSWORD AUDITING</div>
+            <div class="project-icon" aria-hidden="true">🐙</div>
+            <h3>HashKraken</h3>
+            <p>Password-hash auditing tool (MD5, SHA-1/256/512, NTLM) with dictionary, brute-force and mutation rules — for testing the strength of hashes you are authorised to assess.</p>
+            <div class="project-tags"><span>Hashing</span><span>Password policy</span><span>NTLM</span></div>
+            <a href="https://github.com/redX000/HashKraken" target="_blank" rel="noopener noreferrer" class="btn-small"><i class="fab fa-github" aria-hidden="true"></i> VIEW CODE<span class="visually-hidden"> for HashKraken (opens in a new tab)</span></a>
+        </div>
+        <div class="project-card">
+            <div class="severity-badge medium">RECONNAISSANCE</div>
+            <div class="project-icon" aria-hidden="true">🔍</div>
+            <h3>SubHunter</h3>
+            <p>Asynchronous subdomain discovery: DNS enumeration, certificate-transparency lookups (crt.sh) and dangling-CNAME checks — for asset discovery on domains in scope.</p>
+            <div class="project-tags"><span>DNS</span><span>Asset discovery</span><span>Async</span></div>
+            <a href="https://github.com/redX000/SubHunter" target="_blank" rel="noopener noreferrer" class="btn-small"><i class="fab fa-github" aria-hidden="true"></i> VIEW CODE<span class="visually-hidden"> for SubHunter (opens in a new tab)</span></a>
+        </div>
+        <div class="project-card">
+            <div class="severity-badge low">FORENSICS</div>
+            <div class="project-icon" aria-hidden="true">🔐</div>
             <h3>CryptoStego</h3>
-            <p>Steganography toolkit. LSB encoding, XOR encryption, stego analysis, capacity calculator. Hide anything.</p>
-            <div class="project-tags"><span>Stego</span><span>Crypto</span><span>Covert</span></div>
-            <a href="https://github.com/redX000/CryptoStego" target="_blank" class="btn-small"><i class="fab fa-github"></i> DEPLOY</a>
+            <p>Steganography toolkit: LSB encoding with XOR encryption, stego detection and capacity calculation — useful for learning how hidden data is embedded and detected.</p>
+            <div class="project-tags"><span>Steganography</span><span>Crypto</span><span>Forensics</span></div>
+            <a href="https://github.com/redX000/CryptoStego" target="_blank" rel="noopener noreferrer" class="btn-small"><i class="fab fa-github" aria-hidden="true"></i> VIEW CODE<span class="visually-hidden"> for CryptoStego (opens in a new tab)</span></a>
         </div>
     </div>
 
     <div class="flagship-card">
-        <div class="flagship-badge">🔴 FLAGSHIP OPERATION</div>
-        <h3><span class="accent">REDX</span> — Cybersecurity Platform</h3>
-        <p>Founder and red team lead. Integrated platform for offensive security, threat simulation, automated recon, and security research. Multi-developer project — active development as dissertation.</p>
-        <div class="project-tags"><span>Platform</span><span>Offensive Security</span><span>Threat Simulation</span><span>Leadership</span></div>
+        <div class="flagship-badge">IN DEVELOPMENT · PRIVATE REPOSITORY</div>
+        <h3><span class="accent">REDX</span> — Website-Security Toolkit</h3>
+        <p>Independent project: a local security toolkit with a web interface that brings the tools above together (reconnaissance, web checks, packet capture, phishing analysis, hash auditing, steganography and metadata extraction). Active probing is gated behind an explicit authorisation confirmation. The code is not public yet.</p>
+        <div class="project-tags"><span>Python</span><span>Flask</span><span>Web UI</span><span>Small-business security</span></div>
     </div>
 
-    <h3 class="chain-title"><i class="fas fa-microchip"></i> FULL-STACK OPERATIONS</h3>
-    <p class="section-note"><i class="fas fa-satellite"></i> Larger autonomous builds — AI systems and self-running platforms.</p>
+    <h3 class="chain-title"><i class="fas fa-microchip" aria-hidden="true"></i> OTHER SOFTWARE PROJECTS</h3>
+    <p class="section-note"><i class="fas fa-circle-info" aria-hidden="true"></i> Wider software engineering and automation work.</p>
 
     <div class="projects-grid">
-        <div class="project-card" data-severity="high">
-            <div class="severity-badge high">AI SYSTEM</div>
-            <div class="project-icon">🧠</div>
+        <div class="project-card">
+            <div class="severity-badge high">AI ASSISTANT</div>
+            <div class="project-icon" aria-hidden="true">🧠</div>
             <h3>Lisa</h3>
-            <p>Fully local Windows AI assistant — no cloud. Whisper speech recognition and a Mistral-7B model run on-GPU behind a "Hey Lisa" wake word, with persistent semantic memory, proactive voice alerts, and an Electron orb dashboard. Executes live crypto trades on Binance through a five-layer safety system (2-step confirm, daily loss guard, auto-halt on losing streaks, bracket OCO, ATR trailing stop) driven by EMA/RSI/MACD/Ichimoku analysis and walk-forward backtesting.</p>
-            <div class="project-tags"><span>Python</span><span>Local LLM</span><span>Voice</span><span>Algo Trading</span><span>Electron</span></div>
-            <a href="https://github.com/redX000/lisa-windows" target="_blank" class="btn-small"><i class="fab fa-github"></i> DEPLOY</a>
+            <p>Local Windows AI assistant (no cloud): Whisper speech recognition and a Mistral-7B model on the GPU behind a wake word, with persistent semantic memory, voice alerts and an Electron dashboard. Includes an experimental trading module with layered safety controls.</p>
+            <div class="project-tags"><span>Python</span><span>Local LLM</span><span>Voice</span><span>Electron</span></div>
+            <span class="btn-small" aria-disabled="true"><i class="fas fa-lock" aria-hidden="true"></i> PRIVATE REPOSITORY</span>
         </div>
-        <div class="project-card" data-severity="medium">
+        <div class="project-card">
             <div class="severity-badge medium">AUTOMATION</div>
-            <div class="project-icon">🌊</div>
+            <div class="project-icon" aria-hidden="true">🌊</div>
             <h3>Gamma Stream</h3>
-            <p>Autonomous affiliate-income platform for the AI/SaaS niche. Claude generates and SEO-optimises articles, publishes them to WordPress on a Mon/Wed/Fri cadence, then auto-posts to Reddit and Pinterest, runs email nurture sequences, and books commissions into a local ledger. Eleven GitHub Actions cron workflows keep it running with zero manual input; a dark-theme GA4 dashboard rebuilds daily.</p>
-            <div class="project-tags"><span>Node.js</span><span>Claude API</span><span>Automation</span><span>SEO</span><span>CI/CD</span></div>
-            <a href="https://github.com/redX000/gamma-stream-platform" target="_blank" class="btn-small"><i class="fab fa-github"></i> DEPLOY</a>
+            <p>Content-automation platform built with Node.js and the Claude API: article generation and publishing, scheduled with GitHub Actions workflows, with a daily analytics dashboard.</p>
+            <div class="project-tags"><span>Node.js</span><span>Claude API</span><span>CI/CD</span></div>
+            <a href="https://github.com/redX000/gamma-stream-platform" target="_blank" rel="noopener noreferrer" class="btn-small"><i class="fab fa-github" aria-hidden="true"></i> VIEW CODE<span class="visually-hidden"> for Gamma Stream (opens in a new tab)</span></a>
         </div>
     </div>
 </section>
 
-<!-- ========== TRAINING ========== -->
-<section id="training" class="animate">
-    <h2><i class="fas fa-skull-crossbones"></i> TRAINING & OPERATIONS</h2>
+<!-- ========== EDUCATION ========== -->
+<section id="education" class="animate">
+    <h2><i class="fas fa-graduation-cap" aria-hidden="true"></i> EDUCATION &amp; TRAINING</h2>
 
     <div class="edu-card">
-        <div class="edu-badge">ACTIVE</div>
-        <h3>BSc Cybersecurity (Honours)</h3>
-        <p class="edu-meta"><i class="fas fa-building"></i> Solent University — Southampton, UK &nbsp;|&nbsp; <i class="fas fa-calendar"></i> 2023 – Present</p>
+        <div class="edu-badge">FINAL YEAR</div>
+        <h3>BSc (Hons) Cybersecurity</h3>
+        <p class="edu-meta"><i class="fas fa-building" aria-hidden="true"></i> Solent University — Southampton, UK &nbsp;|&nbsp; <i class="fas fa-calendar" aria-hidden="true"></i> 2023 – 2027 (expected graduation 2027)</p>
     </div>
 
-    <h3 class="chain-title"><i class="fas fa-link"></i> KILL CHAIN — MODULE PROGRESSION</h3>
-    <p class="section-note"><i class="fas fa-hand-pointer"></i> Click any module to reveal learning outcomes and operational impact</p>
+    <h3 class="chain-title"><i class="fas fa-list-check" aria-hidden="true"></i> MODULES</h3>
+    <p class="section-note"><i class="fas fa-hand-pointer" aria-hidden="true"></i> Select a module to see what it covered.</p>
 
     <!-- YEAR 1 -->
     <div class="chain-year">
-        <h4><span class="year-badge">Y1</span> RECONNAISSANCE — Foundations</h4>
-        <div class="module-card" data-module="1"><div class="mod-head"><span class="mod-num">01</span><span class="mod-title">Problem Solving Through Programming</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Developed logical thinking, algorithmic reasoning, and structured problem-solving using Python. Built foundational automation skills for security scripting, exploit development, and tool creation.</p></div></div>
-        <div class="module-card" data-module="2"><div class="mod-head"><span class="mod-num">02</span><span class="mod-title">Introduction to Networks & Security</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Built foundational understanding of TCP/IP, OSI model, network protocols, and core security principles. Essential for understanding attack vectors and packet-level threats.</p></div></div>
-        <div class="module-card" data-module="3"><div class="mod-head"><span class="mod-num">03</span><span class="mod-title">Network Applications</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Understood how OS and network services enable communication. Explored DNS, DHCP, HTTP, FTP — services frequently targeted in real-world pentests and exploitation.</p></div></div>
-        <div class="module-card" data-module="4"><div class="mod-head"><span class="mod-num">04</span><span class="mod-title">Databases</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Designed relational databases, wrote complex SQL queries, and analysed data integrity. Critical foundation for SQL injection attacks, data exfiltration, and database forensics.</p></div></div>
-        <div class="module-card" data-module="5"><div class="mod-head"><span class="mod-num">05</span><span class="mod-title">Routing & Switching</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Configured enterprise routing/switching infrastructure. Hands-on with VLANs, ACLs, routing protocols — knowledge exploited in network pivoting and lateral movement.</p></div></div>
-        <div class="module-card" data-module="6"><div class="mod-head"><span class="mod-num">06</span><span class="mod-title">Security Essentials</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Cybersecurity fundamentals: CIA triad, risk management, access control, and defensive strategies. Built baseline knowledge for offensive and defensive operations.</p></div></div>
+        <h4><span class="year-badge">Y1</span> Foundations</h4>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">01</span><span class="mod-title">Problem Solving Through Programming</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Logical thinking, algorithms and structured problem-solving in Python — the basis for writing security scripts and tools.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">02</span><span class="mod-title">Introduction to Networks &amp; Security</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>TCP/IP, the OSI model, network protocols and core security principles.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">03</span><span class="mod-title">Network Applications</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>How operating-system and network services such as DNS, DHCP, HTTP and FTP work, and how they are secured.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">04</span><span class="mod-title">Databases</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Relational design, SQL and data integrity — foundations for secure data handling and database forensics.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">05</span><span class="mod-title">Routing &amp; Switching</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Enterprise routing and switching: VLANs, ACLs and routing protocols.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">06</span><span class="mod-title">Security Essentials</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Security fundamentals: the CIA triad, risk management, access control and defensive strategy.</p></div></div>
     </div>
 
     <!-- YEAR 2 -->
     <div class="chain-year">
-        <h4><span class="year-badge">Y2</span> WEAPONIZATION — Offensive & Defensive</h4>
-        <div class="module-card" data-module="7"><div class="mod-head"><span class="mod-num">07</span><span class="mod-title">Ethical Hacking & Penetration Testing</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Full penetration testing engagements: recon, vulnerability discovery, exploitation, privilege escalation, and professional reporting. Used Metasploit, Burp Suite, Nmap, and custom scripts.</p></div></div>
-        <div class="module-card" data-module="8"><div class="mod-head"><span class="mod-num">08</span><span class="mod-title">Threat Intelligence Analysis</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Analysed real-world threat actors, APTs, and cybercriminal operations using MITRE ATT&CK, Diamond Model, and intelligence lifecycle frameworks. Produced actionable intelligence reports.</p></div></div>
-        <div class="module-card" data-module="9"><div class="mod-head"><span class="mod-num">09</span><span class="mod-title">Network Systems Automation</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Automated network configuration, monitoring, and management using scripting. Built automated security scanning pipelines and infrastructure-as-code deployments.</p></div></div>
-        <div class="module-card" data-module="10"><div class="mod-head"><span class="mod-num">10</span><span class="mod-title">Network Implementation</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Designed and tested secure network architectures. Implemented firewall rules, segmentation strategies, and secure communication channels aligned with business needs.</p></div></div>
-        <div class="module-card" data-module="11"><div class="mod-head"><span class="mod-num">11</span><span class="mod-title">Research Methods Project</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Academic research capabilities: literature review, critical analysis, methodology design, and professional report writing — essential for intelligence documentation and consulting.</p></div></div>
+        <h4><span class="year-badge">Y2</span> Core security</h4>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">07</span><span class="mod-title">Ethical Hacking &amp; Penetration Testing</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Penetration-testing methodology in lab environments: reconnaissance, vulnerability discovery, controlled exploitation, privilege escalation and professional reporting, using tools such as Nmap, Burp Suite and Metasploit.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">08</span><span class="mod-title">Threat Intelligence Analysis</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Analysis of threat actors and cybercriminal operations using MITRE ATT&amp;CK, the Diamond Model and the intelligence lifecycle; intelligence reporting.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">09</span><span class="mod-title">Network Systems Automation</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Automating network configuration, monitoring and management with scripting.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">10</span><span class="mod-title">Network Implementation</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Designing and testing secure network architectures: firewall rules, segmentation and secure communication.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">11</span><span class="mod-title">Research Methods Project</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Literature review, critical analysis, methodology design and professional report writing.</p></div></div>
     </div>
 
     <!-- YEAR 3 -->
     <div class="chain-year">
-        <h4><span class="year-badge">Y3</span> EXPLOITATION — Advanced Operations</h4>
-        <div class="module-card" data-module="12"><div class="mod-head"><span class="mod-num">12</span><span class="mod-title">CyberOps (Cisco)</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>SOC analyst operations: detected, analysed, and responded to threats using SIEM tools, packet analysis, and incident response procedures. Cisco CyberOps Associate certified.</p></div></div>
-        <div class="module-card" data-module="13"><div class="mod-head"><span class="mod-num">13</span><span class="mod-title">Cybercrime & Digital Forensics</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Cybercrime investigation: evidence acquisition, disk imaging, file system analysis, timeline reconstruction, chain of custody. Key for law enforcement and counter-terrorism career paths.</p></div></div>
-        <div class="module-card" data-module="14"><div class="mod-head"><span class="mod-num">14</span><span class="mod-title">Cloud Computing & Virtualization</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Cloud security: AWS/Azure architectures, container security, IAM exploitation, misconfiguration risks, and cloud-native security controls assessment.</p></div></div>
-        <div class="module-card" data-module="15"><div class="mod-head"><span class="mod-num">15</span><span class="mod-title">Internet of Things (IoT)</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>IoT attack surfaces, firmware vulnerabilities, protocol weaknesses, and physical security bypass. Critical for smart infrastructure and counter-terrorism scenarios.</p></div></div>
-        <div class="module-card highlight" data-module="16"><div class="mod-head"><span class="mod-num">16</span><span class="mod-title">Dissertation — REDX Platform</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Designed and co-developed the REDX platform — integrated offensive security for attack simulation, automated recon, vulnerability management, and threat reporting.</p></div></div>
-        <div class="module-card" data-module="17"><div class="mod-head"><span class="mod-num">17</span><span class="mod-title">Industrial Consulting Project</span><i class="fas fa-chevron-right mod-arrow"></i></div><div class="mod-body"><p>Real-world consulting for an external organisation. Risk assessments, security audits, and professional recommendations — replicating cybersecurity consulting in the field.</p></div></div>
+        <h4><span class="year-badge">Y3</span> Specialisation (2026–27, in progress)</h4>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">12</span><span class="mod-title">Cyber Operations (Cisco CyberOps Associate course)</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Security operations centre (SOC) fundamentals: monitoring, alert analysis, packet analysis and incident-response procedures. Cisco Networking Academy CyberOps Associate course: nine checkpoint exams completed with a 90.33% average; final and skills assessments pending. This is course training, not a Cisco certification.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">13</span><span class="mod-title">Cybercrime &amp; Digital Forensics</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Evidence acquisition, disk imaging, file-system analysis, timeline reconstruction and chain of custody.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">14</span><span class="mod-title">Cloud Computing &amp; Virtualisation</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Cloud architectures, identity and access management, container security and common misconfiguration risks.</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">15</span><span class="mod-title">Internet of Things (IoT)</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>IoT architectures, attack surfaces, firmware and protocol weaknesses, and physical-security considerations.</p></div></div>
+        <div class="module-card highlight"><div class="mod-head"><span class="mod-num">16</span><span class="mod-title">Dissertation</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Final-year dissertation project (in progress).</p></div></div>
+        <div class="module-card"><div class="mod-head"><span class="mod-num">17</span><span class="mod-title">Industrial Consulting Project</span><i class="fas fa-chevron-right mod-arrow" aria-hidden="true"></i></div><div class="mod-body"><p>Consulting-style project: risk assessment, security review and prioritised recommendations (in progress).</p></div></div>
     </div>
 
-    <!-- CERTS -->
-    <h3 class="chain-title"><i class="fas fa-certificate"></i> CLEARANCE & CERTIFICATIONS</h3>
+    <!-- TRAINING -->
+    <h3 class="chain-title"><i class="fas fa-certificate" aria-hidden="true"></i> TRAINING &amp; PRACTICE</h3>
     <div class="certs-grid">
-        <div class="cert-card"><i class="fas fa-shield-halved"></i><h4>Cisco CyberOps Associate</h4><span class="cert-status complete">CLEARED</span></div>
-        <div class="cert-card"><i class="fas fa-skull-crossbones"></i><h4>Ethical Hacking & Pen Testing</h4><span class="cert-status complete">CLEARED</span></div>
-        <div class="cert-card"><i class="fas fa-flag"></i><h4>TryHackMe — Red Team Path</h4><span class="cert-status progress">IN PROGRESS</span></div>
-        <div class="cert-card"><i class="fas fa-cube"></i><h4>Hack The Box Labs</h4><span class="cert-status progress">ACTIVE</span></div>
+        <div class="cert-card"><i class="fas fa-shield-halved" aria-hidden="true"></i><h4>Cisco Networking Academy — CyberOps Associate course</h4><span class="cert-status progress">9 CHECKPOINTS · AVG 90.33% · FINAL &amp; SKILLS PENDING</span></div>
+        <div class="cert-card"><i class="fas fa-flag" aria-hidden="true"></i><h4>TryHackMe — learning paths</h4><span class="cert-status progress">ONGOING PRACTICE</span></div>
+        <div class="cert-card"><i class="fas fa-cube" aria-hidden="true"></i><h4>Hack The Box — practice labs</h4><span class="cert-status progress">ONGOING PRACTICE</span></div>
     </div>
+    <p class="section-note"><i class="fas fa-circle-info" aria-hidden="true"></i> No professional certification is claimed on this page.</p>
 </section>
 
-<!-- ========== INTEL REPORTS ========== -->
-<section id="intel" class="animate">
-    <h2><i class="fas fa-file-shield"></i> CLASSIFIED INTEL</h2>
-    <p class="section-note"><i class="fas fa-lock"></i> Click to expand — PDF reports linked when available</p>
+<!-- ========== ACADEMIC WORK ========== -->
+<section id="academic" class="animate">
+    <h2><i class="fas fa-file-lines" aria-hidden="true"></i> ACADEMIC WORK</h2>
+    <p class="section-note"><i class="fas fa-lock" aria-hidden="true"></i> Summaries only. Assessed university reports, briefs and datasets are not published here.</p>
 
-    <div class="intel-card" data-report="1"><div class="intel-class">CONFIDENTIAL</div><div class="intel-head"><i class="fas fa-chevron-right intel-arrow"></i><span>Penetration Testing Report — Web Application Assessment</span></div><div class="intel-body"><p>Full-scope penetration testing: external/internal recon, automated & manual vulnerability discovery, exploitation, CVSS scoring, and remediation aligned with OWASP.</p><div class="project-tags"><span>Recon</span><span>Exploitation</span><span>CVSS</span><span>OWASP</span></div><div class="report-dl"><a href="assets/reports/pentest-report.pdf" target="_blank" class="btn-small"><i class="fas fa-file-pdf"></i> VIEW REPORT (PDF)</a><span class="report-note">Report available after assessment completion</span></div></div></div>
+    <div class="intel-card"><div class="intel-class">COURSEWORK</div><div class="intel-head"><i class="fas fa-chevron-right intel-arrow" aria-hidden="true"></i><span>Penetration testing — web application assessment</span></div><div class="intel-body"><p>Lab-based assessment covering reconnaissance, vulnerability discovery, controlled exploitation, CVSS scoring and OWASP-aligned remediation advice.</p><div class="project-tags"><span>Methodology</span><span>CVSS</span><span>OWASP</span></div></div></div>
 
-    <div class="intel-card" data-report="2"><div class="intel-class">SECRET</div><div class="intel-head"><i class="fas fa-chevron-right intel-arrow"></i><span>Threat Intelligence — Real-World Threat Actors & APTs</span></div><div class="intel-body"><p>Threat actor profiling, TTPs, attack infrastructure, state-sponsored operations analysis. Using MITRE ATT&CK, Diamond Model, and Kill Chain frameworks.</p><div class="project-tags"><span>APT</span><span>MITRE ATT&CK</span><span>Counter-Intelligence</span></div><div class="report-dl"><a href="assets/reports/threat-intel.pdf" target="_blank" class="btn-small"><i class="fas fa-file-pdf"></i> VIEW REPORT (PDF)</a><span class="report-note">Report available after assessment completion</span></div></div></div>
+    <div class="intel-card"><div class="intel-class">COURSEWORK</div><div class="intel-head"><i class="fas fa-chevron-right intel-arrow" aria-hidden="true"></i><span>Threat intelligence — threat actors and APT groups</span></div><div class="intel-body"><p>Threat-actor profiling, tactics, techniques and procedures, and infrastructure analysis using MITRE ATT&amp;CK, the Diamond Model and the Cyber Kill Chain.</p><div class="project-tags"><span>APT</span><span>MITRE ATT&amp;CK</span><span>Reporting</span></div></div></div>
 
-    <div class="intel-card" data-report="3"><div class="intel-class">CONFIDENTIAL</div><div class="intel-head"><i class="fas fa-chevron-right intel-arrow"></i><span>Digital Forensics — Cybercrime Case Study</span></div><div class="intel-body"><p>Evidence acquisition, disk imaging, file system analysis, timeline reconstruction, chain of custody. Adversarial and law enforcement perspectives — applicable to counter-terrorism evidence handling.</p><div class="project-tags"><span>Evidence</span><span>Forensics</span><span>Chain of Custody</span></div><div class="report-dl"><a href="assets/reports/digital-forensics.pdf" target="_blank" class="btn-small"><i class="fas fa-file-pdf"></i> VIEW REPORT (PDF)</a><span class="report-note">Report available after assessment completion</span></div></div></div>
+    <div class="intel-card"><div class="intel-class">COURSEWORK</div><div class="intel-head"><i class="fas fa-chevron-right intel-arrow" aria-hidden="true"></i><span>Digital forensics — cybercrime case study</span></div><div class="intel-body"><p>Evidence acquisition, disk imaging, file-system analysis, timeline reconstruction and chain of custody.</p><div class="project-tags"><span>Evidence</span><span>Forensics</span><span>Chain of custody</span></div></div></div>
 
-    <div class="intel-card" data-report="4"><div class="intel-class">RESTRICTED</div><div class="intel-head"><i class="fas fa-chevron-right intel-arrow"></i><span>Industrial Consulting — Security Assessment</span></div><div class="intel-body"><p>Real-world consulting: risk analysis, vulnerability assessment, security architecture review, and prioritised remediation roadmap for external organisation.</p><div class="project-tags"><span>Risk</span><span>Architecture</span><span>Consulting</span></div><div class="report-dl"><a href="assets/reports/consulting-report.pdf" target="_blank" class="btn-small"><i class="fas fa-file-pdf"></i> VIEW REPORT (PDF)</a><span class="report-note">Report available after assessment completion</span></div></div></div>
+    <div class="intel-card"><div class="intel-class">IN PROGRESS</div><div class="intel-head"><i class="fas fa-chevron-right intel-arrow" aria-hidden="true"></i><span>Industrial consulting — security assessment</span></div><div class="intel-body"><p>Risk analysis, vulnerability assessment, security architecture review and a prioritised remediation roadmap.</p><div class="project-tags"><span>Risk</span><span>Architecture</span><span>Consulting</span></div></div></div>
 </section>
 
 <!-- ========== LANGUAGES ========== -->
-<section class="animate">
-    <h2><i class="fas fa-language"></i> COMMS CAPABILITY</h2>
+<section id="languages" class="animate">
+    <h2><i class="fas fa-language" aria-hidden="true"></i> LANGUAGES</h2>
     <div class="lang-grid">
-        <div class="lang-card"><span class="lang-flag">🇲🇦</span><h4>Arabic</h4><div class="lang-bar"><div class="lang-fill" data-width="100"></div></div><span class="lang-level">NATIVE</span></div>
-        <div class="lang-card"><span class="lang-flag">🇬🇧</span><h4>English</h4><div class="lang-bar"><div class="lang-fill" data-width="95"></div></div><span class="lang-level">FLUENT</span></div>
-        <div class="lang-card"><span class="lang-flag">🇫🇷</span><h4>French</h4><div class="lang-bar"><div class="lang-fill" data-width="80"></div></div><span class="lang-level">ADVANCED</span></div>
+        <div class="lang-card"><span class="lang-flag" aria-hidden="true">🇲🇦</span><h3>Arabic</h3><div class="lang-bar" aria-hidden="true"><div class="lang-fill" data-width="100"></div></div><span class="lang-level">NATIVE</span></div>
+        <div class="lang-card"><span class="lang-flag" aria-hidden="true">🇬🇧</span><h3>English</h3><div class="lang-bar" aria-hidden="true"><div class="lang-fill" data-width="95"></div></div><span class="lang-level">FLUENT</span></div>
+        <div class="lang-card"><span class="lang-flag" aria-hidden="true">🇫🇷</span><h3>French</h3><div class="lang-bar" aria-hidden="true"><div class="lang-fill" data-width="80"></div></div><span class="lang-level">ADVANCED</span></div>
     </div>
 </section>
 
 <!-- ========== CONTACT ========== -->
-<section id="comms" class="animate">
-    <h2><i class="fas fa-satellite-dish"></i> ESTABLISH COMMS</h2>
-    <p class="section-note"><i class="fas fa-shield-halved"></i> Secure channels for professional inquiries, consulting, and opportunities.</p>
+<section id="contact" class="animate">
+    <h2><i class="fas fa-envelope" aria-hidden="true"></i> CONTACT</h2>
+    <p class="section-note"><i class="fas fa-handshake" aria-hidden="true"></i> Open to graduate roles, placements and professional conversations.</p>
     <div class="contact-grid">
-        <div class="contact-card"><i class="fas fa-envelope"></i><h4>ENCRYPTED MAIL</h4><a href="mailto:yassineax10@gmail.com">yassineax10@gmail.com</a></div>
-        <div class="contact-card"><i class="fas fa-phone"></i><h4>DIRECT LINE</h4><a href="tel:+447442928375">+44 744 292 8375</a></div>
-        <div class="contact-card"><i class="fab fa-linkedin"></i><h4>LINKEDIN</h4><a href="https://www.linkedin.com/in/yassine-lasraoui-158473299" target="_blank">Connect</a></div>
-        <div class="contact-card"><i class="fab fa-github"></i><h4>GITHUB</h4><a href="https://github.com/redX000" target="_blank">redX000</a></div>
+        <div class="contact-card"><i class="fas fa-envelope" aria-hidden="true"></i><h3>EMAIL</h3><a href="mailto:yassineax10@gmail.com">yassineax10@gmail.com</a></div>
+        <div class="contact-card"><i class="fab fa-linkedin" aria-hidden="true"></i><h3>LINKEDIN</h3><a href="https://www.linkedin.com/in/yassine-lasraoui-158473299" target="_blank" rel="noopener noreferrer">Connect on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+        <div class="contact-card"><i class="fab fa-github" aria-hidden="true"></i><h3>GITHUB</h3><a href="https://github.com/redX000" target="_blank" rel="noopener noreferrer">redX000<span class="visually-hidden"> (opens in a new tab)</span></a></div>
     </div>
 </section>
 
 </main>
 
-<button id="back-to-top" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+<button id="back-to-top" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 
 <footer>
-    <div class="footer-logo"><span class="logo-bracket">[</span>RED<span class="accent">X</span><span class="logo-bracket">]</span></div>
-    <p>© 2026 Yassine Lasraoui — Counter-Threat Operations</p>
+    <div class="footer-logo" aria-hidden="true"><span class="logo-bracket">[</span>RED<span class="accent">X</span><span class="logo-bracket">]</span></div>
+    <p>© 2026 Yassine Lasraoui — Cybersecurity portfolio. Independent projects; not affiliated with or endorsed by Solent University or Cisco.</p>
     <p class="footer-links">
-        <a href="https://github.com/redX000" target="_blank"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/yassine-lasraoui-158473299" target="_blank"><i class="fab fa-linkedin"></i></a>
-        <a href="mailto:yassineax10@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/redX000" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/yassine-lasraoui-158473299" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="mailto:yassineax10@gmail.com" aria-label="Email Yassine"><i class="fas fa-envelope" aria-hidden="true"></i></a>
     </p>
 </footer>
 
